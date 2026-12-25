@@ -1,0 +1,4 @@
+interface:
+  display_name: "小圆椒正文配图"
+  short_description: "用亲切型小圆椒手绘解释医学科普、公众号文章与科研教学中的判断步骤和易错点"
+  default_prompt: "用 $xiaoyuanjiao-illustrations 给这篇文章配图，使用原版亲切型小圆椒，让角色通过操作资料和道具解释关键判断，并保留充分留白。"
